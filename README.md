@@ -39,3 +39,5 @@ js/config.js	설정	- 이름, GitHub 아이디, 이메일
 여러 이벤트 처리	| 같은 속성에서 제한적	 | 여러 이벤트 등록 가능
 코드 분리	      | 상대적으로 어려움	   | HTML과 JS 분리 가능
 유지보수	      | 구조가 복잡해질수 있음 | 기능별 관리에 유리
+
+<img width="756" height="197" alt="스크린샷 2026-12-20 오후 6 39 34" src="https://github.com/user-attachments/assets/eeadc39c-a9f9-44f6-92a1-febad702d2d3" />
