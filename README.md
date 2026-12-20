@@ -26,12 +26,7 @@ js/app.js	동작	- 이벤트, API, 상태 관리
 js/config.js	설정	- 이름, GitHub 아이디, 이메일
 
 시멘틱 태그	(HTML 요소가 어떤 의미와 역할을 하는지 명확하게 표현하는 태그) : 콘텐츠의 의미와 역할을 기준으로 태그를 선택
-<header>	페이지 상단 영역
-<nav>	메뉴 및 페이지 이동
-<main>	페이지의 주요 콘텐츠
-<section>	Hero, About, Skills 등의 영역
-<article>	독립적인 프로젝트 카드
-<footer>	저작권 및 소셜 링크
+<img width="486" height="266" alt="스크린샷 2026-12-20 오후 6 43 25" src="https://github.com/user-attachments/assets/61cd7467-45d6-4d8c-a23c-e473351803c1" />
 
   
 <img width="782" height="439" alt="이벤트" src="https://github.com/user-attachments/assets/10f6fca3-ab66-481e-9cd0-4ee54d0d5d51" />
